@@ -10,4 +10,5 @@ Welcome to the wiki of the SlideshowEx widget!
 
 ## Documentation
 * [First steps](https://github.com/rvalitov/widgetkit-slideshow-ex/wiki/First-steps)
-* [How to make the image, overlay or the whole slide clickable](https://github.com/rvalitov/widgetkit-slideshow-ex/wiki/How-to-make-the-whole-slide-clickable) 
+* [How to make the whole slide clickable](https://github.com/rvalitov/widgetkit-slideshow-ex/wiki/How-to-make-the-whole-slide-clickable)
+* [How to use the lightbox mode](https://github.com/rvalitov/widgetkit-slideshow-ex/wiki/How-to-use-a-lightbox)
