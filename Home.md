@@ -15,6 +15,7 @@ If you know how to improve this wiki or can share your examples of using the wid
 * [First steps](https://github.com/rvalitov/widgetkit-slideshow-ex/wiki/First-steps)
 * [How to make the whole slide clickable](https://github.com/rvalitov/widgetkit-slideshow-ex/wiki/How-to-make-the-whole-slide-clickable)
 * [How to use the lightbox mode](https://github.com/rvalitov/widgetkit-slideshow-ex/wiki/How-to-use-a-lightbox)
+* [Accessibility](https://github.com/rvalitov/widgetkit-slideshow-ex/wiki/Accessibility)
 
 ## How to contribute
 * [Improvement of the Widget](https://github.com/rvalitov/widgetkit-slideshow-ex/wiki/Improvement-of-the-widget)
